@@ -20,7 +20,7 @@
 		"repository": "coworkinc/plugin-db-planetscale"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"@planetscale/database": "^2.0.0"
 	},
 	"license": "MIT"
